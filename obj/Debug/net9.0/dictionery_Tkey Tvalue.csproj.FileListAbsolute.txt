@@ -1,0 +1,14 @@
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.AssemblyInfoInputs.cache
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.AssemblyInfo.cs
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.csproj.CoreCompileInputs.cache
+C:\Users\alian\dictionery_Tkey Tvalue\bin\Debug\net9.0\dictionery_Tkey Tvalue.exe
+C:\Users\alian\dictionery_Tkey Tvalue\bin\Debug\net9.0\dictionery_Tkey Tvalue.deps.json
+C:\Users\alian\dictionery_Tkey Tvalue\bin\Debug\net9.0\dictionery_Tkey Tvalue.runtimeconfig.json
+C:\Users\alian\dictionery_Tkey Tvalue\bin\Debug\net9.0\dictionery_Tkey Tvalue.dll
+C:\Users\alian\dictionery_Tkey Tvalue\bin\Debug\net9.0\dictionery_Tkey Tvalue.pdb
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.dll
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\refint\dictionery_Tkey Tvalue.dll
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.pdb
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\dictionery_Tkey Tvalue.genruntimeconfig.cache
+C:\Users\alian\dictionery_Tkey Tvalue\obj\Debug\net9.0\ref\dictionery_Tkey Tvalue.dll

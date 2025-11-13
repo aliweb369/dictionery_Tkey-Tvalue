@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "dictionery_Tkey Tvalue/1.0.0": {
+        "runtime": {
+          "dictionery_Tkey Tvalue.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "dictionery_Tkey Tvalue/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
